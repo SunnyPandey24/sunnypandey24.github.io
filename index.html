@@ -211,12 +211,12 @@
 
 <div class="wrap">
   <header class="hero">
-    <div class="eyebrow"><span class="dot"></span>OPEN TO INTERNSHIPS &amp; ANALYST ROLES</div>
+    <div class="eyebrow"><span class="dot"></span>OPEN TO DATA ANALYST, DATA ENGINEER &amp; AI DATA ENGINEER ROLES</div>
     <div class="hero-top">
       <div class="avatar">SP</div>
       <div>
         <h1 class="title">Sunny Kumar Pandey</h1>
-        <p class="role">Data Analyst &mdash; <b>turning raw tables into dollar-quantified decisions</b>, with SQL, Python, Excel &amp; Power BI. Building toward AI Data Engineering.</p>
+        <p class="role">Data Analyst &rarr; AI Data Engineer &mdash; <b>turning raw tables into dollar-quantified decisions and shipping production ML systems</b>, with SQL, Python, FastAPI, Docker &amp; Power BI.</p>
       </div>
     </div>
 
@@ -236,7 +236,8 @@
     </div>
 
     <div class="stat-strip">
-      <div class="stat"><div class="stat-num">3</div><div class="stat-label">end-to-end<br>case studies</div></div>
+      <div class="stat"><div class="stat-num">5</div><div class="stat-label">end-to-end<br>builds</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-label">live APIs &amp;<br>dashboards deployed</div></div>
       <div class="stat"><div class="stat-num">$1.67M</div><div class="stat-label">churn risk<br>quantified</div></div>
       <div class="stat"><div class="stat-num">$11.16M</div><div class="stat-label">attrition cost<br>modeled</div></div>
       <div class="stat"><div class="stat-num">19+</div><div class="stat-label">SQL queries &amp;<br>35+ DAX measures</div></div>
@@ -245,7 +246,51 @@
 
   <section class="section" id="projects">
     <div class="sec-label">// case studies</div>
-    <h2 class="sec-heading">Three datasets. Three business decisions.</h2>
+    <h2 class="sec-heading">Five builds. Five business decisions.</h2>
+
+    <div class="card">
+      <div class="card-bar"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="filename">cardio-risk-platform</span></div>
+      <div class="card-body">
+        <div class="card-top">
+          <div>
+            <h3 class="card-title">Cardiovascular Risk Platform &mdash; Full Data + ML Stack</h3>
+            <div class="card-stack">FastAPI · PostgreSQL · Docker · Prefect · MLflow · Prometheus/Grafana · GitHub Actions CI/CD</div>
+          </div>
+          <div class="kpi"><div class="kpi-num">0.73</div><div class="kpi-label">ROC-AUC, deployed model</div></div>
+        </div>
+        <ul class="findings">
+          <li>Rebuilt an Excel/SQL/Power BI analysis into a full platform: ETL &rarr; trained ML model &rarr; FastAPI backend with auth &rarr; Postgres &rarr; containerized deployment.</li>
+          <li>Prefect orchestrates the pipeline end-to-end; MLflow tracks every experiment and registers the model.</li>
+          <li>CI/CD via GitHub Actions tests the pipeline and backend and builds Docker images on every push &mdash; pipeline is live and passing.</li>
+        </ul>
+        <div class="card-foot">
+          <div class="tags"><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">MLOps</span></div>
+          <a class="view-link" href="https://github.com/SunnyPandey24/cardio-risk-platform" target="_blank" rel="noopener">View repo →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-bar"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="filename">XAI-medrisk</span></div>
+      <div class="card-body">
+        <div class="card-top">
+          <div>
+            <h3 class="card-title">XAI-MedRisk &mdash; Explainable Clinical Risk Prediction</h3>
+            <div class="card-stack">Python · scikit-learn · SHAP · FastAPI · Gemini API</div>
+          </div>
+          <div class="kpi"><div class="kpi-num">SHAP</div><div class="kpi-label">explanations, plain-language</div></div>
+        </div>
+        <ul class="findings">
+          <li>Predicts diabetes risk from patient data with a trained classifier served over FastAPI.</li>
+          <li>SHAP surfaces exactly which factors drove each prediction &mdash; not just a probability.</li>
+          <li>Gemini API translates the SHAP output into a plain-language explanation a non-technical patient or clinician can actually use.</li>
+        </ul>
+        <div class="card-foot">
+          <div class="tags"><span class="tag">Explainable AI</span><span class="tag">SHAP</span><span class="tag">LLM</span></div>
+          <a class="view-link" href="https://github.com/SunnyPandey24/XAI-medrisk" target="_blank" rel="noopener">View repo →</a>
+        </div>
+      </div>
+    </div>
 
     <div class="card">
       <div class="card-bar"><span class="tdot"></span><span class="tdot"></span><span class="tdot"></span><span class="filename">sql-revenue-concentration-analysis</span></div>
@@ -318,10 +363,11 @@
     <div class="sec-label">// schema</div>
     <h2 class="sec-heading">Skills</h2>
     <div class="schema">
-      <div class="schema-row"><div class="schema-key">languages</div><div class="schema-val">SQL (CTEs, window functions, NTILE/RANK), Python (pandas, NumPy, matplotlib, seaborn)</div></div>
+      <div class="schema-row"><div class="schema-key">languages</div><div class="schema-val">SQL (CTEs, window functions, NTILE/RANK), Python (pandas, NumPy, scikit-learn, matplotlib, seaborn)</div></div>
       <div class="schema-row"><div class="schema-key">bi_tools</div><div class="schema-val">Power BI (DAX, star-schema modeling), Microsoft Excel (SUMIFS/COUNTIFS/INDEX-MATCH)</div></div>
       <div class="schema-row"><div class="schema-key">databases</div><div class="schema-val">PostgreSQL, SQLite</div></div>
-      <div class="schema-row"><div class="schema-key">ai_foundations</div><div class="schema-val">Generative AI concepts, Agentic AI workflows, Prompt Engineering, REST APIs</div></div>
+      <div class="schema-row"><div class="schema-key">data_engineering</div><div class="schema-val">FastAPI, Docker, Prefect, Airflow (reference), MLflow, GitHub Actions CI/CD, Prometheus/Grafana</div></div>
+      <div class="schema-row"><div class="schema-key">ai_ml</div><div class="schema-val">Explainable AI (SHAP), LLM integration (Gemini API), REST APIs, model training &amp; evaluation</div></div>
       <div class="schema-row"><div class="schema-key">core_strengths</div><div class="schema-val">Data cleaning &amp; ETL, exploratory analysis, dashboard design, business storytelling with data</div></div>
     </div>
   </section>
@@ -332,8 +378,8 @@
     <div class="about-grid">
       <div class="about-text">
         <p>I learn by shipping. Instead of stopping at tutorials, I turn each new tool into a self-contained case study with a real dataset, a real number, and a real recommendation — the same workflow a junior data analyst runs against a production warehouse table.</p>
-        <p>That habit has produced three projects so far: a revenue &amp; delivery-risk analysis, a churn intelligence platform, and an HR attrition cost model — each one owned end-to-end, from schema design to the final "so what" for a non-technical stakeholder.</p>
-        <p>I'm now extending that foundation into Generative AI, agentic AI workflows, APIs, and prompt engineering, with the goal of becoming an AI Data Engineer.</p>
+        <p>That habit started with three analytics case studies — a revenue &amp; delivery-risk analysis, a churn intelligence platform, and an HR attrition cost model — each owned end-to-end, from schema design to the final "so what" for a non-technical stakeholder.</p>
+        <p>I've since extended it into the data engineering and AI layer: <b>cardio-risk-platform</b> rebuilds one of those analyses into a full stack with a FastAPI backend, Docker deployment, Prefect orchestration, and MLflow tracking, and <b>XAI-medrisk</b> pairs a trained model with SHAP and an LLM to explain its own predictions in plain language.</p>
       </div>
       <div class="info-card">
         <div class="ik">Education</div>
@@ -367,9 +413,9 @@
   const body = document.getElementById('termBody');
   const fullHTML =
     '<span class="prompt">sunny@career</span> <span style="color:#7E8CB0">~</span> % <span class="query">SELECT</span> name, focus, next_step <span class="query">FROM</span> sunny <span class="query">WHERE</span> goal = <span class="result">\'AI Data Engineer\'</span>;\n\n' +
-    'name        | focus                          | next_step\n' +
-    '------------+--------------------------------+--------------------\n' +
-    'Sunny Pandey| SQL · Python · Power BI · Excel| GenAI & Agentic AI\n';
+    'name        | focus                                    | next_step\n' +
+    '------------+------------------------------------------+--------------------\n' +
+    'Sunny Pandey| SQL · Python · FastAPI · Docker · MLflow  | Spark & Kafka\n';
 
   let i = 0;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
